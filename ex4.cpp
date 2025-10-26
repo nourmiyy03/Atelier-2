@@ -3,13 +3,13 @@ using namespace std ;
 
 int main(){
     int n;
-    cout<< "Saisir la taille du tableau :";
+    cout<< "Saisir la taille du tableau : ";
     cin>> n;
 
     int* tab = new int[n];
     cout << "Saisir " << n << " entiers :\n" ;
      for (int i = 0; i < n; i++) {
-        cout <<"T[<"<<i<<"] : " ;
+        cout <<"T["<<i<<"] : " ;
         cin >> tab[i];
     }
 
